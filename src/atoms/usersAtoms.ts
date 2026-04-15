@@ -73,7 +73,7 @@ export const editUserAtom = atom(
   }
 )
 
-// TOGGLE
+
 export const toggleStatusAtom = atom(
   null,
   (get, set, id: number) => {
